@@ -1,0 +1,29 @@
+# Obsidian
+.obsidian/
+*.canvas
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Compiled binaries & temp
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Large generated files (only keep in Releases)
+红队攻防实战教材_完整版.md
+红队攻防实战教材_完整版.docx
+红队攻防实战教材_完整版.pdf
