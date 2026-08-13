@@ -1,3 +1,5 @@
+
+
 # 红队攻防实战教材
 
 > **Red Team Operations: A Comprehensive Field Guide**
@@ -101,8 +103,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/AXFCVD/red-team-textbook.git
-cd red-team-textbook
+git clone https://github.com/AXFCVD/hongdui-gongfang-shizhan-jiaocai.git
+cd hongdui-gongfang-shizhan-jiaocai
 
 # 使用 Obsidian 打开（推荐）
 # 直接打开仓库根目录，.obsidian/ 配置自动生效
